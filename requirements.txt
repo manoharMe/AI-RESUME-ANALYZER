@@ -3,4 +3,4 @@ uvicorn[standard]
 google-genai
 python-dotenv
 python-multipart
-jinjia2
+Jinjia2
